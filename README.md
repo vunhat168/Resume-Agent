@@ -18,7 +18,7 @@ To handle the variety of CV formats provided by candidates, the system implement
 * **Text Extraction:** The system first attempts to extract embedded text layers using `PyMuPDF`. This is the primary path for modern, digitally-generated PDFs.
 * **OCR Fallback (for Scanned CVs):** If the PDF is identified as an image-based or scanned document (no selectable text), the system triggers an OCR pipeline using Pytesseract.
 
-### 2. Extraction StageStage
+### 2. Extraction Stage
 The system is engineered to interpret candidate data within a specific industrial context (e.g., IT or Banking). Based on the target domain selected by the recruiter, the LLM extract these information from the resume:
     * *Current role:* The most recent or relevant professional title.
     * *Experience_years:* Total years of experience, normalized into a numerical format for filtering.
